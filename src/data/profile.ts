@@ -32,7 +32,7 @@ const localized = {
   es: {
     role: 'Software Engineer full-stack',
     location: 'Buenos Aires, Argentina',
-    cv: 'https://drive.google.com/file/d/1PR-0fl9LPA7of98ONMy_1qrB3-NW-fzr/view?usp=drive_link',
+    cv: '/cv/Gustavo-Nicolas-Gimenez-CV-ES.pdf',
     skills: [
       { group: 'Tecnologías', items: stack },
       { group: 'Idiomas', items: ['Español (nativo)', 'Inglés (B2)'] },
@@ -41,7 +41,7 @@ const localized = {
   en: {
     role: 'full-stack Software Engineer',
     location: 'Buenos Aires, Argentina',
-    cv: 'https://drive.google.com/file/d/1O8Gw7vqJEMitHG0ia7XbJYSQpf_4aur-/view?usp=drive_link',
+    cv: '/cv/Gustavo-Nicolas-Gimenez-CV-EN.pdf',
     skills: [
       { group: 'Technologies', items: stack },
       { group: 'Languages', items: ['Spanish (native)', 'English (B2)'] },
